@@ -1,0 +1,409 @@
+.d-flex {
+  display: flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.w-100 {
+  width: 100%;
+}
+@media (max-width: 1280px) {
+  .container {
+    grid-template-columns: 1fr 1fr 1fr 260px;
+  }
+  #dashboard .header .left {
+    width: auto;
+  }
+  #dashboard .header .right .title h1,
+  #dashboard .sidebar .right .title h1 {
+    font-size: 30px;
+  }
+  #dashboard .Activities,
+  #dashboard .Invoices {
+    padding: 20px;
+  }
+  #dashboard .table-1 {
+    overflow-x: auto;
+  }
+
+  #dashboard table {
+    min-width: 580px;
+  }
+}
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 0 0 15px;
+    grid-template-columns: 1.3fr 1.3fr 0.2fr;
+    gap: 20px 20px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header header sidebar-tablet"
+      "row-1 row-1 sidebar-tablet"
+      "Income Activities sidebar-tablet"
+      "table table sidebar-tablet"
+      "account-summary Invoices sidebar-tablet"
+      "payments Budget sidebar-tablet";
+  }
+  #dashboard .sidebar {
+    display: none;
+  }
+  #dashboard .header,
+  #dashboard .row-1,
+  #dashboard .table,
+  #dashboard .Activities,
+  #dashboard .Invoices,
+  #dashboard .Budget,
+  #dashboard .payments,
+  #dashboard .Income,
+  #dashboard .account-summary,
+  #dashboard .sidebar-tablet {
+    margin-right: 0;
+    width: 100%;
+  }
+  #dashboard .account-summary {
+    height: 100%;
+  }
+  #dashboard .sidebar-tablet {
+    display: flex;
+    grid-area: sidebar-tablet;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    padding-top: 8px;
+    height: 100dvh;
+    overflow-y: auto;
+    align-self: start;
+    gap: 5px;
+  }
+  #dashboard .sidebar-tablet .right .logo {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background-color: #4037de;
+    margin-bottom: 20px;
+  }
+  #dashboard .sidebar-tablet .right .logo i {
+    font-size: 18px;
+    color: #fff;
+  }
+  #dashboard .sidebar-tablet .home {
+    gap: 10px;
+    align-items: center;
+    padding: 10px 12px;
+    background-color: #eff6ff;
+    margin-bottom: 4px;
+    border-radius: 10px;
+  }
+  #dashboard .sidebar-tablet .home i {
+    color: #155dfc;
+    font-size: 16px;
+  }
+  #dashboard .sidebar-tablet .one {
+    padding: 16px 24px;
+    align-items: center;
+  }
+  #dashboard .sidebar-tablet .monthly-pills {
+    margin-bottom: 30px;
+  }
+  #dashboard .sidebar-tablet .one i {
+    color: #4a5565;
+    font-size: 16px;
+  }
+  #dashboard .sidebar-tablet .icon {
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  #dashboard .sidebar-tablet .fill {
+    background-color: #dbe8fc;
+    color: #155dfc;
+  }
+  #dashboard .sidebar-tablet .fill-1 {
+    background-color: #e6faee;
+    color: #00a63e;
+  }
+  #dashboard .sidebar-tablet .fill-2 {
+    background-color: #efe0fc;
+    color: #9810fa;
+  }
+  #dashboard .sidebar-tablet .fill-3 {
+    background-color: #fff0e6;
+    color: #f54900;
+  }
+  #dashboard .row-1 {
+    width: 100%;
+    grid-area: row-1;
+    margin-right: 0;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0 0 0 20px;
+    gap: 20px 20px;
+  }
+  #dashboard .card .fill {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #6a7282;
+    margin-bottom: 10px;
+  }
+  #dashboard .Activities,
+  #dashboard .Invoices,
+  #dashboard .Income {
+    padding: 20px;
+  }
+  #dashboard .account-summary {
+    padding: 20px 20px 10px 20px;
+  }
+  #dashboard .card .price {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #000;
+    margin-bottom: 10px;
+  }
+  #dashboard .row-1 {
+    width: 100%;
+    grid-area: row-1;
+    margin-right: 0px;
+    justify-content: space-between;
+  }
+  #dashboard .card-1,
+  #dashboard .card-2,
+  #dashboard .card-3 {
+    margin-right: 0;
+  }
+  #dashboard .Budget .card-one .icon-box .info-2 .text-4 {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 16px;
+    width: fit-content;
+    padding: 6px 8px;
+    border-radius: 20px;
+  }
+  #dashboard .table-1 {
+    overflow-x: auto;
+  }
+
+  #dashboard table {
+    min-width: 620px;
+  }
+  #dashboard .account-summary .card {
+    align-items: flex-start;
+    padding: 16px 20px;
+  }
+  #dashboard .account-summary .card .bank {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  #dashboard .account-summary .card .amount {
+    align-self: self-end;
+  }
+}
+@media (max-width: 640px) {
+  .container {
+    padding: 0 20px;
+    grid-template-columns: 1fr;
+    gap: 20px 0;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header"
+      "card-6"
+      "card-7"
+      "card-8"
+      "Activities"
+      "table"
+      "Invoices"
+      "Budget"
+      "Income"
+      "account-summary"
+      "payments";
+  }
+  .container > * {
+    min-width: 0;
+  }
+  #dashboard .header {
+    padding: 20px 10px;
+    margin-top: 20px;
+  }
+  #dashboard .sidebar,
+  #dashboard .sidebar-tablet,
+  #dashboard .row-1 {
+    display: none;
+  }
+  #dashboard .card-6,
+  #dashboard .card-7,
+  #dashboard .card-8 {
+    display: block;
+    width: 100%;
+  }
+  #dashboard .card-6 {
+    grid-area: card-6;
+  }
+  #dashboard .card-7 {
+    grid-area: card-7;
+  }
+  #dashboard .card-8 {
+    grid-area: card-8;
+  }
+  #dashboard .table-1 {
+    overflow-x: auto;
+  }
+
+  #dashboard table {
+    min-width: 540px;
+  }
+  #dashboard .header .right .title h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  #dashboard .header .right .title p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: #6a7282;
+  }
+  #dashboard .header .right .logo {
+    padding: 12px 14px;
+    border-radius: 14px;
+    background-color: #4037de;
+  }
+  #dashboard .header .right .logo i {
+    font-size: 18px;
+    color: #fff;
+  }
+  #dashboard .header .left .type {
+    display: none;
+  }
+}
+@media (max-width: 639px) {
+  .header {
+    display: none;
+  }
+  #dashboard .header-mobile {
+    display: block;
+  }
+  .container {
+    padding: 10px 20px 0 20px;
+    grid-template-columns: 1fr;
+    gap: 20px 0;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header-mobile"
+      "card-6"
+      "card-7"
+      "card-8"
+      "Activities"
+      "table"
+      "Invoices"
+      "Budget"
+      "Income"
+      "account-summary"
+      "payments";
+  }
+  #dashboard .header-mobile {
+    grid-area: header-mobile;
+    background: #fbfcfe;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  #dashboard .header-mobile .top {
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+  }
+  #dashboard .header-mobile .logo {
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: #4037de;
+  }
+  #dashboard .header-mobile h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  #dashboard .header-mobile .title p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: #6a7282;
+  }
+  #dashboard .header-mobile .logo {
+    padding: 10px 12px;
+    border-radius: 14px;
+    background-color: #4037de;
+  }
+  #dashboard .header-mobile .logo i {
+    font-size: 16px;
+    color: #fff;
+  }
+  #dashboard .header-mobile .logo i {
+    color: #fff;
+  }
+  #dashboard .header-mobile .title {
+    text-align: right;
+  }
+  #dashboard .header-mobile .middle {
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+  }
+  #dashboard .header-mobile .person img {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+  }
+  #dashboard .header-mobile .actions {
+    gap: 10px;
+  }
+  #dashboard .header-mobile button {
+    padding: 10px 14px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fff;
+  }
+  #dashboard .header-mobile .btn-1 {
+    position: relative;
+  }
+  #dashboard .header-mobile .btn-1 span {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: red;
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+  }
+  #dashboard .header-mobile .status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: #f0fdf4;
+    color: #15803d;
+    padding: 8px;
+    border-radius: 10px;
+  }
+  #dashboard .header-mobile .status .connect {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    color: #008236;
+  }
+  #dashboard .header-mobile .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+  }
+}

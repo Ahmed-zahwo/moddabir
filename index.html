@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدبٌر | إدارة أموالك بذكاء</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div id="dashboard">
+      <div class="container">
+        <div class="header d-flex">
+          <div class="right d-flex">
+            <div class="logo"><i class="fa-solid fa-coins"></i></div>
+            <div class="title">
+              <h1>مدبّر</h1>
+              <p>إدارة أموالك بذكاء</p>
+            </div>
+            <div class="status">
+              <span class="dot"></span>
+              <span class="connect">متصل</span>
+            </div>
+          </div>
+          <div class="left d-flex">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button class="btn-1">
+              <i class="fa-regular fa-bell"></i> <span>2</span>
+            </button>
+            <div class="person d-flex">
+              <div class="info">
+                <p class="name">سيف أسامة</p>
+                <p class="type">حساب مميز</p>
+              </div>
+              <div class="photo">
+                <img
+                  class="w-100"
+                  src="images/avatar-1.jpg"
+                  alt="صورة سيف اسامه"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="header-mobile">
+          <div class="top d-flex">
+            <div class="logo">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <div class="title">
+              <h1>مدبّر</h1>
+              <p>إدارة أموالك بذكاء</p>
+            </div>
+          </div>
+          <div class="middle d-flex">
+            <div class="actions d-flex">
+              <button class="btn-1">
+                <i class="fa-regular fa-bell"></i>
+                <span>2</span>
+              </button>
+              <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+            <div class="person">
+              <img src="images/avatar-1.jpg" alt="صورة سيف أسامة" />
+            </div>
+          </div>
+          <div class="status">
+            <span class="dot"></span>
+            <span>متصل</span>
+          </div>
+        </div>
+        <div class="sidebar-tablet">
+          <div class="right d-flex">
+            <div class="logo"><i class="fa-solid fa-coins"></i></div>
+          </div>
+          <div class="home d-flex">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="one transactions d-flex">
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+          </div>
+          <div class="one budgets d-flex">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <div class="one incomes d-flex">
+            <i class="fa-solid fa-piggy-bank"></i>
+          </div>
+          <div class="one monthly-pills d-flex">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+          </div>
+          <div class="icon fill d-flex">
+            <i class="fa-solid fa-paper-plane"></i>
+          </div>
+          <div class="icon fill-1 d-flex">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <div class="icon fill-2 d-flex">
+            <i class="fa-solid fa-receipt"></i>
+          </div>
+          <div class="icon fill-3 d-flex">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+        </div>
+        <div class="sidebar">
+          <div class="right d-flex">
+            <div class="logo"><i class="fa-solid fa-coins"></i></div>
+            <div class="title">
+              <h1>مدبّر</h1>
+              <p>إدارة أموالك بذكاء</p>
+            </div>
+          </div>
+          <div class="home d-flex">
+            <i class="fa-solid fa-house"></i>
+            <p>الصفحة الرئيسية</p>
+          </div>
+          <div class="one transactions d-flex">
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            <p>المعاملات</p>
+          </div>
+          <div class="one budgets d-flex">
+            <i class="fa-solid fa-chart-pie"></i>
+            <p>الميزانيات</p>
+          </div>
+          <div class="one incomes d-flex">
+            <i class="fa-solid fa-piggy-bank"></i>
+            <p>المدخرات</p>
+          </div>
+          <div class="one monthly-pills d-flex">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+            <p>الفواتير الشهرية</p>
+          </div>
+          <p class="text">إجراءات سريعة</p>
+          <div class="two send d-flex">
+            <div class="icon fill d-flex">
+              <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <p>إرسال أموال</p>
+          </div>
+          <div class="two deposit d-flex">
+            <div class="icon fill-1 d-flex">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <p>إضافة أموال</p>
+          </div>
+          <div class="two pay d-flex">
+            <div class="icon fill-2 d-flex">
+              <i class="fa-solid fa-receipt"></i>
+            </div>
+            <p>دفع فاتورة</p>
+          </div>
+          <div class="two invest d-flex">
+            <div class="icon fill-3 d-flex">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <p>استثمار</p>
+          </div>
+        </div>
+        <div class="row-1 d-flex">
+          <div class="card card-3">
+            <p class="fill">الرصيد الحالي</p>
+            <p dir="rtl" class="price">
+              <span dir="ltr">8,450</span>
+              جنية
+            </p>
+            <div class="down d-flex">
+              <span>2.5%+</span>
+              <i class="fa-solid fa-arrow-up"></i>
+            </div>
+          </div>
+          <div class="card card-1">
+            <p class="fill">المصروفات</p>
+            <p dir="rtl" class="price">
+              <span dir="ltr">10,000</span>
+              جنية
+            </p>
+            <div class="down d-flex">
+              <span>1.2%-</span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </div>
+          </div>
+          <div class="card card-2">
+            <p class="fill">الدخل</p>
+            <p dir="rtl" class="price">
+              <span dir="ltr">15,000</span>
+              جنية
+            </p>
+            <div class="down d-flex">
+              <span>8.2%+</span>
+              <i class="fa-solid fa-arrow-up"></i>
+            </div>
+          </div>
+        </div>
+        <div class="card card-3 card-6">
+          <p class="fill">الرصيد الحالي</p>
+          <p dir="rtl" class="price">
+            <span dir="ltr">8,450</span>
+            جنية
+          </p>
+          <div class="down d-flex">
+            <span>2.5%+</span>
+            <i class="fa-solid fa-arrow-up"></i>
+          </div>
+        </div>
+        <div class="card card-1 card-7">
+          <p class="fill">المصروفات</p>
+          <p dir="rtl" class="price">
+            <span dir="ltr">10,000</span>
+            جنية
+          </p>
+          <div class="down d-flex">
+            <span>1.2%-</span>
+            <i class="fa-solid fa-arrow-down"></i>
+          </div>
+        </div>
+        <div class="card card-2 card-8">
+          <p class="fill">الدخل</p>
+          <p dir="rtl" class="price">
+            <span dir="ltr">15,000</span>
+            جنية
+          </p>
+          <div class="down d-flex">
+            <span>8.2%+</span>
+            <i class="fa-solid fa-arrow-up"></i>
+          </div>
+        </div>
+        <div class="Activities d-flex">
+          <h3>الأنشطة الحديثة</h3>
+          <div class="account fill-1 d-flex">
+            <div class="icon"><i class="fa-solid fa-user-plus"></i></div>
+            <div class="info d-flex">
+              <div class="lable color-1 d-flex">
+                <h4>إنشاء حساب توفير جديد</h4>
+                <span>حساب</span>
+              </div>
+              <p>تم إنشاء حساب توفير بنك الأهلي بنجاح</p>
+              <span>منذ ساعة واحدة </span>
+            </div>
+          </div>
+          <div class="account fill-2 d-flex">
+            <div class="icon visa"><i class="fa-solid fa-credit-card"></i></div>
+            <div class="info d-flex">
+              <div class="lable color-2 d-flex">
+                <h4>إضافة بطاقة جديدة</h4>
+                <span>بطاقة</span>
+              </div>
+              <p>تمت إضافة بطاقة Visa الجديدة ****2847</p>
+              <span>منذ 3 ساعات</span>
+            </div>
+          </div>
+          <hr class="line" />
+          <a href="">عرض جميع الأنشطة (23)</a>
+        </div>
+        <div class="table">
+          <div class="title d-flex">
+            <h3>المعاملات الأخيرة</h3>
+            <a href="" class="more d-flex">
+              <span>عرض الكل</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="table-1">
+            <table>
+              <thead>
+                <tr>
+                  <th>المعاملة</th>
+                  <th>الفئة</th>
+                  <th>التاريخ</th>
+                  <th>الحالة</th>
+                  <th>المبلغ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo">
+                        <img
+                          src="images/avatar-2.jpg"
+                          alt="صوره محمود النجار "
+                        />
+                      </div>
+                      <div class="person">
+                        <p class="one">محمود النجار</p>
+                        <p class="two">تحويل أموال</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill income d-flex">
+                      <i class="fa-solid fa-arrow-down"></i>
+                      <span>دخل</span>
+                    </div>
+                  </td>
+                  <td class="font">١٤ أكتوبر ٢٠٢٥</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color">+350 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-1">
+                        <i class="fa-solid fa-utensils"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">مطعم Meat moot</p>
+                        <p class="two">دفع مطعم</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill food d-flex">
+                      <i class="fa-solid fa-utensils"></i>
+                      <span>طعام</span>
+                    </div>
+                  </td>
+                  <td class="font">14 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-2200 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-2">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">مشتريات Amazon</p>
+                        <p class="two">تسوق إلكتروني</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill shopping d-flex">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                      <span>تسوق</span>
+                    </div>
+                  </td>
+                  <td class="font">13 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-1250 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo">
+                        <img src="images/avatar-1.jpg" alt="صورة عمر المهدي" />
+                      </div>
+                      <div class="person">
+                        <p class="one">عمر المهدي</p>
+                        <p class="two">دفع فاتورة مقسمة</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill pill d-flex">
+                      <i class="fa-solid fa-users"></i>
+                      <span>فاتورة مقسمة</span>
+                    </div>
+                  </td>
+                  <td class="font">13 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-1400 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo">
+                        <img src="images/avatar-3.jpg" alt="صورة محمد عوض" />
+                      </div>
+                      <div class="person">
+                        <p class="one">محمد عوض</p>
+                        <p class="two">دفع عمل حر</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill free d-flex">
+                      <i class="fa-solid fa-briefcase"></i>
+                      <span>عمل</span>
+                    </div>
+                  </td>
+                  <td class="font">12 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color">+2500 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-3">
+                        <i class="fa-solid fa-gas-pump"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">محطة وقود Shell</p>
+                        <p class="two">شراء وقود</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill shell d-flex">
+                      <i class="fa-solid fa-car"></i>
+                      <span>مواصلات</span>
+                    </div>
+                  </td>
+                  <td class="font">12 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status pendeing">معلق</div>
+                  </td>
+                  <td class="amount color-1">-700 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-4">
+                        <i class="fa-solid fa-film"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">اشتراك Netflix</p>
+                        <p class="two">اشتراك شهري</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill fun d-flex">
+                      <i class="fa-solid fa-tv"></i>
+                      <span>ترفيه</span>
+                    </div>
+                  </td>
+                  <td class="font">11 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-780 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-5">
+                        <i class="fa-solid fa-dumbbell"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">نادي FitLife</p>
+                        <p class="two">عضوية شهرية</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill gym d-flex">
+                      <i class="fa-solid fa-heart-pulse"></i>
+                      <span>صحة</span>
+                    </div>
+                  </td>
+                  <td class="font">10 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-500 جنية</td>
+                </tr>
+                <tr>
+                  <td class="cell-1">
+                    <div class="user-info d-flex">
+                      <div class="photo box-color-6">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                      </div>
+                      <div class="person">
+                        <p class="one">كورس Jonas</p>
+                        <p class="two">دورة تدريبية</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="cell-2">
+                    <div class="fill education d-flex">
+                      <i class="fa-solid fa-book"></i>
+                      <span>تعليم</span>
+                    </div>
+                  </td>
+                  <td class="font">9 أكتوبر، 2025</td>
+                  <td>
+                    <div class="status completed">مكتمل</div>
+                  </td>
+                  <td class="amount color-1">-250 جنية</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="Invoices d-flex">
+          <div class="title d-flex">
+            <h3>الفواتير الشهرية</h3>
+            <a href="" class="more d-flex">
+              <span>عرض الكل</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="price">
+            <p class="paragraph-1">1920 جنية</p>
+            <p class="paragraph-2">إجمالي الفواتير الشهرية</p>
+          </div>
+          <div class="pills d-flex">
+            <div class="internet d-flex">
+              <div class="inner">
+                <div class="icon icon-1"><i class="fa-solid fa-wifi"></i></div>
+                <p class="one">إنترنت</p>
+                <p class="two">450 جنية</p>
+                <p class="three three-1">يستحق في 3 أيام</p>
+              </div>
+            </div>
+            <div class="bolt d-flex">
+              <div class="inner">
+                <div class="icon icon-2"><i class="fa-solid fa-bolt"></i></div>
+                <p class="one">كهرباء</p>
+                <p class="two">400 جنية</p>
+                <p class="three three-2">يستحق في 5 أيام</p>
+              </div>
+            </div>
+          </div>
+          <div class="pills d-flex">
+            <div class="internet d-flex">
+              <div class="inner">
+                <div class="icon icon-3"><i class="fa-solid fa-phone"></i></div>
+                <p class="one">هاتف</p>
+                <p class="two">290 جنية</p>
+                <p class="three three-3">يستحق في 10 أيام</p>
+              </div>
+            </div>
+            <div class="bolt d-flex">
+              <div class="inner">
+                <div class="icon icon-4"><i class="fa-solid fa-tv"></i></div>
+                <p class="one">Netflix</p>
+                <p class="two">780 جنية</p>
+                <p class="three three-4">يستحق في 15 أيام</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="Budget d-flex">
+          <div class="title d-flex">
+            <h3>نظرة عامة على الميزانية</h3>
+            <a href="" class="more d-flex">
+              <span> التفاصيل</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="item d-flex">
+            <div class="total d-flex">
+              <p class="total-1">إجمالي الميزانية</p>
+              <p class="total-2">المتبقي</p>
+            </div>
+            <div class="price d-flex">
+              <p class="price-1">10000 جنية</p>
+              <p class="price-2">1750 جنية</p>
+            </div>
+            <div class="use d-flex">
+              <span class="use-1">المستخدم: 8250 جنية </span>
+              <span class="use-2">82.5% </span>
+            </div>
+            <div class="out">
+              <div class="in"></div>
+            </div>
+          </div>
+          <div class="card-one">
+            <div class="icon-box d-flex">
+              <div class="icon style-1 d-flex">
+                <i class="fa-solid fa-film"></i>
+              </div>
+              <div class="info d-flex">
+                <div class="info-1 d-flex">
+                  <p class="text-1">ترفيه</p>
+                  <p class="text-2">750 جنية</p>
+                </div>
+                <div class="info-2 d-flex">
+                  <p class="text-3">الميزانية: 1500 جنية</p>
+                  <p class="text-4 fill-1">متبقي 50%</p>
+                </div>
+              </div>
+            </div>
+            <div class="out">
+              <div class="in in-1"></div>
+            </div>
+          </div>
+          <div class="card-one">
+            <div class="icon-box d-flex">
+              <div class="icon style-2 d-flex">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+              </div>
+              <div class="info d-flex">
+                <div class="info-1 d-flex">
+                  <p class="text-1">فواتير</p>
+                  <p class="text-2">2000 جنية</p>
+                </div>
+                <div class="info-2 d-flex">
+                  <p class="text-3">االميزانية: 2000 جنية</p>
+                  <p class="text-4 fill-2">مستخدم 100%</p>
+                </div>
+              </div>
+            </div>
+            <div class="out">
+              <div class="in in-2"></div>
+            </div>
+          </div>
+          <div class="card-one">
+            <div class="icon-box d-flex">
+              <div class="icon style-3 d-flex">
+                <i class="fa-solid fa-heart"></i>
+              </div>
+              <div class="info d-flex">
+                <div class="info-1 d-flex">
+                  <p class="text-1">العناية الشخصية</p>
+                  <p class="text-2">1200 جنية</p>
+                </div>
+                <div class="info-2 d-flex">
+                  <p class="text-3">الميزانية: 1500 جنية</p>
+                  <p class="text-4 fill-3">متبقي 20%</p>
+                </div>
+              </div>
+            </div>
+            <div class="out">
+              <div class="in in-3"></div>
+            </div>
+          </div>
+          <div class="card-one">
+            <div class="icon-box d-flex">
+              <div class="icon style-4 d-flex">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="info d-flex">
+                <div class="info-1 d-flex">
+                  <p class="text-1">مستلزمات المنزل</p>
+                  <p class="text-2">4300 جنية</p>
+                </div>
+                <div class="info-2 d-flex">
+                  <p class="text-3">الميزانية: 5000 جنية</p>
+                  <p class="text-4 fill-4">متبقي 14%</p>
+                </div>
+              </div>
+            </div>
+            <div class="out">
+              <div class="in in-4"></div>
+            </div>
+          </div>
+        </div>
+        <div class="payments">
+          <div class="title d-flex">
+            <h3>وسائل الدفع</h3>
+            <a href="" class="more d-flex">
+              <span> إدارة </span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="parent">
+            <div class="card-inner">
+              <div class="fill-1 box front-face d-flex">
+                <div class="item d-flex">
+                  <div class="empty d-flex">
+                    <div class="empty-1"></div>
+                  </div>
+                  <i class="fa-brands fa-cc-visa"></i>
+                </div>
+                <div class="card-number d-flex">
+                  <span>••••</span>
+                  <span>••••</span>
+                  <span>••••</span>
+                  <span>4532</span>
+                </div>
+                <div class="id d-flex">
+                  <div class="name">
+                    <p>حامل البطاقة</p>
+                    <p>سيف أسامه</p>
+                  </div>
+                  <div class="ex d-flex">
+                    <p>تنتهي</p>
+                    <span>12/26</span>
+                  </div>
+                </div>
+                <span class="label">أساسية</span>
+              </div>
+              <div class="fill-2 box back-face d-flex">
+                <div class="tip"></div>
+                <p class="paragraph">توقيع معتمد - غير صالحة بدون توقيع</p>
+                <div class="qr d-flex">
+                  <div class="scan"></div>
+                  <span>4532</span>
+                </div>
+                <div class="number-10 d-flex">
+                  <div class="cvv d-flex">
+                    <span class="serial">cvv</span>
+                    <span class="otp d-flex">123</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="parent">
+            <div class="card-inner">
+              <div class="fill-3 box front-face d-flex">
+                <div class="item d-flex">
+                  <div class="empty d-flex">
+                    <div class="empty-1"></div>
+                  </div>
+                  <i class="fa-brands fa-cc-mastercard"></i>
+                </div>
+                <div class="card-number d-flex">
+                  <span>••••</span>
+                  <span>••••</span>
+                  <span>••••</span>
+                  <span>8901</span>
+                </div>
+                <div class="id d-flex">
+                  <div class="name">
+                    <p>حامل البطاقة</p>
+                    <p>سيف أسامه</p>
+                  </div>
+                  <div class="ex d-flex">
+                    <p>تنتهي</p>
+                    <span>08/27</span>
+                  </div>
+                </div>
+              </div>
+              <div class="fill-2 box back-face d-flex">
+                <div class="tip"></div>
+                <p class="paragraph">توقيع معتمد - غير صالحة بدون توقيع</p>
+                <div class="qr d-flex">
+                  <div class="scan"></div>
+                  <span>8901</span>
+                </div>
+                <div class="number-10 d-flex">
+                  <div class="cvv d-flex">
+                    <span class="serial">cvv</span>
+                    <span class="otp d-flex">456</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="parent parent-1">
+            <div class="card-inner">
+              <div class="fill-4 box front-face d-flex">
+                <div class="item d-flex">
+                  <div class="empty d-flex">
+                    <div class="empty-1"></div>
+                  </div>
+                  <i class="fa-brands fa-paypal"></i>
+                </div>
+                <div class="card-number d-flex">
+                  <span>حسلب Paypal</span>
+                </div>
+                <div class="id d-flex">
+                  <div class="name name-1">
+                    <p class="word">الأيميل</p>
+                    <p class="mail">seif@example.com</p>
+                  </div>
+                  <div class="ex d-flex">
+                    <p>الحالة</p>
+                    <span class="verfiy">موثق</span>
+                  </div>
+                </div>
+              </div>
+              <div class="fill-2 box back-face d-flex">
+                <div class="tip"></div>
+                <p class="paragraph">توقيع معتمد - غير صالحة بدون توقيع</p>
+                <div class="qr d-flex">
+                  <div class="scan"></div>
+                  <span>PP01</span>
+                </div>
+                <div class="number-10 d-flex">
+                  <div class="cvv d-flex">
+                    <span class="serial">ID</span>
+                    <span class="otp d-flex">PP-01</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="Income d-flex">
+          <div class="title d-flex">
+            <h3>الدخل مقابل المصروفات</h3>
+            <a href="" class="more d-flex">
+              <span> التحليل</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="item d-flex">
+            <div class="in d-flex">
+              <div class="box"></div>
+              <p class="text-1">الدخل</p>
+            </div>
+            <div class="out d-flex">
+              <div class="box-1"></div>
+              <p class="text-2">المصروفات</p>
+            </div>
+          </div>
+          <div class="weeks d-flex">
+            <div class="week-1 d-flex">
+              <div class="up d-flex">
+                <div class="green green-1"></div>
+                <div class="red red-1"></div>
+              </div>
+              <p>الأسبوع 1</p>
+            </div>
+            <div class="week-1 d-flex">
+              <div class="up d-flex">
+                <div class="green green-2"></div>
+                <div class="red red-2"></div>
+              </div>
+              <p>الأسبوع 2</p>
+            </div>
+            <div class="week-1 d-flex">
+              <div class="up d-flex">
+                <div class="green green-3"></div>
+                <div class="red red-3"></div>
+              </div>
+              <p>الأسبوع 3</p>
+            </div>
+            <div class="week-1 d-flex">
+              <div class="up d-flex">
+                <div class="green green-4"></div>
+                <div class="red red-4"></div>
+              </div>
+              <p>الأسبوع 4</p>
+            </div>
+          </div>
+        </div>
+        <div class="account-summary d-flex">
+          <div class="title d-flex">
+            <h3>ملخص الحساب</h3>
+            <a href="" class="more d-flex">
+              <span> التقاصيل</span>
+              <i class="fa-solid fa-chevron-left"></i>
+            </a>
+          </div>
+          <div class="card d-flex">
+            <div class="icon icon-1 d-flex">
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <div class="bank d-flex">
+              <div class="account d-flex">
+                <p>حساب جاري</p>
+                <span>بنك مصر [•••• 4532] </span>
+              </div>
+              <div class="amount"><p>8,450 جنية</p></div>
+            </div>
+          </div>
+          <div class="card d-flex">
+            <div class="icon icon-2 d-flex">
+              <i class="fa-solid fa-piggy-bank"></i>
+            </div>
+            <div class="bank d-flex">
+              <div class="account d-flex">
+                <p>حساب التوفير</p>
+                <span>بنك مصر [•••• 8901] </span>
+              </div>
+              <div class="amount"><p>297,540 جنية</p></div>
+            </div>
+          </div>
+          <div class="card d-flex">
+            <div class="icon icon-3 d-flex">
+              <i class="fa-solid fa-credit-card"></i>
+            </div>
+            <div class="bank d-flex">
+              <div class="account d-flex">
+                <p>بطاقة ائتمان</p>
+                <span>متاح: 1,850 جنية من 2,500 جنية </span>
+              </div>
+              <div class="amount amount-2"><p>- 6,000 جنية</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

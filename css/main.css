@@ -1,0 +1,1532 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background-color: #f9fafb;
+}
+::selection {
+  background-color: #3b82f6;
+  color: #fff;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  direction: ltr;
+  width: 100%;
+  padding: 0 0 0 20px;
+  align-items: start;
+  display: grid;
+  grid-template-columns: 1.8fr 1.8fr 1.8fr 1.1fr;
+  gap: 20px 20px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "header header header sidebar"
+    "row-1 row-1 row-1 sidebar"
+    "table table Activities sidebar"
+    "table table Invoices sidebar"
+    "payments Income Budget sidebar"
+    "payments account-summary Budget sidebar"
+}
+.container * {
+  direction: rtl;
+}
+#dashboard .header-mobile{
+  display:none;
+}
+#dashboard .header {
+  grid-area: header;
+  justify-content: space-between;
+  align-items: center;
+  width: 98%;
+  background-color: #fbfcfe;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+#dashboard .header .left {
+  width: 30%;
+  gap: 10px;
+  align-items: center;
+  justify-content: left;
+}
+#dashboard .header .left .person {
+  gap: 10px;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 6px 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+#dashboard .header .left .person:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+#dashboard .header .left .photo {
+  width: 40px;
+  height: 40px;
+}
+#dashboard .header .left .photo img {
+  border-radius: 10px;
+}
+#dashboard .header .left .name {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #101828;
+}
+#dashboard .header .left .type {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+#dashboard .header .left button {
+  padding: 8px 12px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border-color: rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
+}
+#dashboard .header .left button:hover {
+  background-color: #f3f4f6;
+}
+#dashboard .header .left .btn-1 {
+  position: relative;
+}
+#dashboard .header .left .btn-1 span {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  color: #fff;
+  background-color: red;
+  width: fit-content;
+  border-radius: 50px;
+  padding: 1px 4px;
+}
+#dashboard .header .right {
+  text-align: right;
+  align-items: center;
+  gap: 20px;
+}
+#dashboard .header .right .status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f0fdf4;
+  color: #15803d;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#dashboard .header .right .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+#dashboard .header .right .title h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+#dashboard .header .right .title p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+#dashboard .header .right .logo {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background-color: #4037de;
+}
+#dashboard .header .right .logo i {
+  font-size: 18px;
+  color: #fff;
+}
+#dashboard .sidebar-tablet{
+  display: none;
+}
+#dashboard .sidebar {
+  grid-area: sidebar;
+  flex-direction: column;
+  align-items: start;
+  background-color: #fff;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  padding-top: 30px;
+  padding-right: 16px;
+  height: 100dvh;
+  overflow-y: auto;
+  align-self: start;
+}
+#dashboard .sidebar .right {
+  text-align: right;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+#dashboard .sidebar .right .title h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+#dashboard .sidebar .right .title p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+#dashboard .sidebar .right .logo {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background-color: #4037de;
+}
+#dashboard .sidebar .right .logo i {
+  font-size: 18px;
+  color: #fff;
+}
+#dashboard .sidebar .home {
+  gap: 10px;
+  align-items: center;
+  padding: 10px 24px;
+  background-color: #eff6ff;
+  border-radius: 10px;
+  margin-bottom: 4px;
+  width: fit-content;
+}
+#dashboard .sidebar .home i {
+  color: #155dfc;
+  font-size: 16px;
+}
+#dashboard .sidebar .home p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #1447e6;
+}
+#dashboard .sidebar .one {
+  padding: 16px 24px;
+  gap: 10px;
+  align-items: center;
+}
+#dashboard .sidebar .one i {
+  color: #4a5565;
+  font-size: 16px;
+}
+#dashboard .sidebar .one p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #4a5565;
+}
+#dashboard .sidebar .text {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #364153;
+  margin-top: 30px;
+  margin-bottom: 16px;
+}
+#dashboard .sidebar .two {
+  padding: 16px 20px;
+  gap: 10px;
+  align-items: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+#dashboard .sidebar .two:hover{
+background-color: #FAFAFA;
+border-radius: 10px;
+border: none;
+transform: translateX(4px);
+}
+#dashboard .sidebar .two p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #111827;
+}
+#dashboard .sidebar .icon {
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+#dashboard .sidebar .fill {
+  background-color: #dbe8fc;
+  color: #155dfc;
+}
+#dashboard .sidebar .fill-1 {
+  background-color: #E6FAEE;
+  color: #00a63e;
+}
+#dashboard .sidebar .fill-2 {
+  background-color: #efe0fc;
+  color: #9810fa;
+}
+#dashboard .sidebar .fill-3 {
+  background-color: #fff0e6;
+  color: #f54900;
+}
+#dashboard .row-1{
+width: 100%;
+grid-area: row-1;
+margin-right: 20px;
+}
+#dashboard .card {
+  text-align: right;
+  width: 100%;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  width: calc(33.333% - 10px);
+}
+#dashboard .card .fill {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+  margin-bottom: 10px;
+}
+#dashboard .card .price {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #000;
+  margin-bottom: 10px;
+}
+#dashboard .card .down {
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+#dashboard .card .down span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+#dashboard .card .down i {
+  font-size: 14px;
+}
+#dashboard .card-1 .down span,
+#dashboard .card-1 .down i {
+  color: red;
+}
+#dashboard .card-2 .down span,
+#dashboard .card-2 .down i {
+  color: green;
+}
+#dashboard .card-3 .down span,
+#dashboard .card-3 .down i {
+  color: green;
+}
+#dashboard .card-1 {
+  margin-right: 20px;
+}
+#dashboard .card-2 {
+  margin-right: 16px;
+}
+#dashboard .card-3 {
+  margin-right: 20px;
+}
+#dashboard .card-6,#dashboard .card-7, #dashboard .card-8{
+  display: none;
+}
+#dashboard .Activities {
+  grid-area: Activities;
+  flex-direction: column;
+  align-items: start;
+  margin-right: 20px;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+#dashboard .Activities h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .Activities .account {
+  padding: 10px;
+  border-radius: 10px;
+  gap: 10px;
+  width: 100%;
+  align-items: start;
+  justify-content: start;
+  margin-bottom: 10px;
+}
+#dashboard .Activities .fill-1 {
+  background-color: #eff6ff;
+  border-left: 4px solid #2b7fff;
+}
+#dashboard .Activities .fill-2 {
+  background-color: #f0fdf4;
+  border-left: 4px solid #00c950;
+}
+#dashboard .Activities .info {
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+}
+#dashboard .Activities .info .lable {
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+#dashboard .Activities .info .lable span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+#dashboard .Activities .info .color-1 span {
+  color: #155dfc;
+}
+#dashboard .Activities .info .color-2 span {
+  color: #00c950;
+}
+#dashboard .Activities .info h4 {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #101828;
+  margin-bottom: 6px;
+}
+#dashboard .Activities .info p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #4a5565;
+  margin-bottom: 16px;
+}
+#dashboard .Activities .info span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #4a5565;
+}
+#dashboard .Activities .icon {
+  background-color: #dbeafe;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 50px;
+}
+#dashboard .Activities .visa {
+  background-color: #dbfce7;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 50px;
+}
+
+#dashboard .Activities .icon i {
+  color: #155dfc;
+}
+#dashboard .Activities .visa i {
+  color: #00c950;
+}
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: #e5e7eb;
+  border: none;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+#dashboard .Activities a {
+  text-align: center;
+  width: 100%;
+  color: #1447e6;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  transition: 0.3s ease;
+}
+#dashboard .Activities a:hover {
+  color: #0935b9;
+}
+#dashboard .table {
+  grid-area: table;
+  margin-right: 8px;
+  padding: 30px 20px 20px 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+#dashboard .table .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .table .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .table .title .more:hover {
+  color: #101828;
+}
+#dashboard .table .title .more i {
+  font-size: 12px;
+}
+#dashboard .table .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .table .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .table-1 {
+  padding: 20px 20px 10px 20px;
+}
+#dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+#dashboard thead th {
+  text-align: right;
+  padding-bottom: 16px;
+  color: #364153;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+#dashboard tbody td {
+  padding: 18px 0;
+  border-top: 1px solid #eee;
+  vertical-align: middle;
+}
+#dashboard table .user-info {
+  align-items: center;
+  gap: 12px;
+}
+
+#dashboard table .photo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+#dashboard table .user-info .box-color-1 {
+  background-color: #ffedd4;
+  padding: 10px 10px;
+  text-align: center;
+  color: #f54900;
+}
+#dashboard table .user-info .box-color-2 {
+  background-color: #dbeafe;
+  padding: 10px 10px;
+  text-align: center;
+  color: #155dfc;
+}
+#dashboard table .user-info .box-color-3 {
+  background-color: #ffe2e2;
+  padding: 10px 10px;
+  text-align: center;
+  color: red;
+}
+#dashboard table .user-info .box-color-4 {
+  background-color: #e0e7ff;
+  padding: 10px 10px;
+  text-align: center;
+  color: #4f39f6;
+}
+#dashboard table .user-info .box-color-5 {
+  background-color: #cefafe;
+  padding: 10px 10px;
+  text-align: center;
+  color: #0092b8;
+}
+#dashboard table .user-info .box-color-6 {
+  background-color: #d0fae5;
+  padding: 10px 10px;
+  text-align: center;
+  color: #009966;
+}
+#dashboard table .photo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#dashboard table .one {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #101828;
+  margin-bottom: 4px;
+}
+#dashboard table .two {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #667085;
+}
+#dashboard table .fill {
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+#dashboard table .income {
+  background: #dcfce7;
+  color: #16a34a;
+}
+#dashboard table .food {
+  background: #ffedd4;
+  color: #f54900;
+}
+#dashboard table .shopping {
+  background: #dbeafe;
+  color: #155dfc;
+}
+#dashboard table .pill {
+  background: #f3e8ff;
+  color: #6e11b0;
+}
+#dashboard table .free {
+  background: #dbfce7;
+  color: #016630;
+}
+#dashboard table .shell {
+  background: #ffe2e2;
+  color: #9f0712;
+}
+#dashboard table .fun {
+  background: #e0e7ff;
+  color: #372ab1;
+}
+#dashboard table .gym {
+  background: #cefafe;
+  color: #005f78;
+}
+#dashboard table .education {
+  background: #d0fae5;
+  color: #006045;
+}
+#dashboard table .status {
+  width: fit-content;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+}
+#dashboard table .completed {
+  background: #dcfce7;
+  color: #007c2e;
+}
+#dashboard table .pendeing {
+  background: #fef9c2;
+  color: #894b00;
+}
+#dashboard table .amount {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+#dashboard table .color {
+  color: #16a34a;
+}
+#dashboard table .color-1 {
+  color: #101828;
+}
+#dashboard table .font {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #4a5565;
+}
+#dashboard .Invoices {
+  grid-area: Invoices;
+  flex-direction: column;
+  align-items: start;
+  margin-right: 20px;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+#dashboard .Invoices .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .Invoices .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .Invoices .title .more:hover {
+  color: #101828;
+}
+#dashboard .Invoices .title .more i {
+  font-size: 12px;
+}
+#dashboard .Invoices .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .Invoices .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .Invoices .price {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 16px;
+}
+#dashboard .Invoices .price .paragraph-1 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #101828;
+}
+#dashboard .Invoices .price .paragraph-2 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+#dashboard .Invoices .internet {
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+  padding-left: 5px;
+  width: 50%;
+}
+#dashboard .Invoices .bolt {
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+  padding-right: 5px;
+  width: 50%;
+}
+#dashboard .Invoices .pills {
+  width: 100%;
+  margin-bottom: 10px;
+}
+#dashboard .Invoices .inner {
+  background-color: #f9fafb;
+  padding: 20px;
+  border-radius: 10px;
+}
+#dashboard .Invoices .inner .icon {
+  background-color: #dbeafe;
+  padding: 4px 8px;
+  border-radius: 8px;
+  width: fit-content;
+  margin: auto;
+  margin-bottom: 4px;
+}
+#dashboard .Invoices .inner .icon-1 {
+  background-color: #dbeafe;
+}
+#dashboard .Invoices .inner .icon-2 {
+  background-color: #fef9c2;
+}
+#dashboard .Invoices .inner .icon-3 {
+  background-color: #dbfce7;
+}
+#dashboard .Invoices .inner .icon-4 {
+  background-color: #ffe2e2;
+}
+#dashboard .Invoices .inner .icon-1 i {
+  color: #155dfc;
+}
+#dashboard .Invoices .inner .icon-2 i {
+  color: #d08700;
+}
+#dashboard .Invoices .inner .icon-3 i {
+  color: #00a63e;
+}
+#dashboard .Invoices .inner .icon-4 i {
+  color: #ed3941;
+}
+#dashboard .Invoices .inner .one {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+#dashboard .Invoices .inner .two {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #101828;
+}
+#dashboard .Invoices .inner .three {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+#dashboard .Invoices .inner .three-1 {
+  color: #fb2c36;
+}
+#dashboard .Invoices .inner .three-2 {
+  color: #ff6900;
+}
+#dashboard .Invoices .inner .three-3 {
+  color: #00c950;
+}
+
+#dashboard .Budget {
+  grid-area: Budget;
+  flex-direction: column;
+  align-items: start;
+  margin-right: 20px;
+  padding: 20px 15px 20px 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+#dashboard .Budget .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .Budget .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .Budget .title .more:hover {
+  color: #101828;
+}
+#dashboard .Budget .title .more i {
+  font-size: 12px;
+}
+#dashboard .Budget .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .Budget .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .Budget .item {
+  flex-direction: column;
+  width: 100%;
+  padding: 20px;
+  background-color: #eef4ff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+#dashboard .Budget .item .total,
+#dashboard .Budget .item .use {
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+#dashboard .Budget .item .price {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+#dashboard .Budget .item .total-1 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #155dfc;
+}
+#dashboard .Budget .item .total-2 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #6a7282;
+}
+#dashboard .Budget .item .price-1 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #1c398e;
+}
+#dashboard .Budget .item .price-2 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #00a63e;
+}
+#dashboard .Budget .item .use-1,
+#dashboard .Budget .item .use-2 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #4a5565;
+}
+#dashboard .Budget .item .out {
+  width: 100%;
+  height: 8px;
+  border-radius: 20px;
+  background-color: #e5e7eb;
+}
+#dashboard .Budget .item .in {
+  width: 82.5%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: #4a72ff;
+}
+#dashboard .Budget .card-one {
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+#dashboard .Budget .card-one:hover {
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+  background-color: #f5f6f8;
+}
+#dashboard .Budget .card-one .icon-box {
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+#dashboard .Budget .card-one .icon-box .icon {
+  width: 50px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+#dashboard .Budget .card-one .icon-box .style-1 {
+  background-color: #ffedd4;
+  color: #f54900;
+}
+#dashboard .Budget .card-one .icon-box .style-2 {
+  background-color: #fee2e2;
+  color: #e7000b;
+}
+#dashboard .Budget .card-one .icon-box .style-3 {
+  background-color: #fce7f3;
+  color: #e60076;
+}
+#dashboard .Budget .card-one .icon-box .style-4 {
+  background-color: #dcfce7;
+  color: #00a63e;
+}
+#dashboard .Budget .card-one .icon-box .info {
+  flex-direction: column;
+  width: 100%;
+
+}
+#dashboard .Budget .card-one .icon-box .info-1,
+#dashboard .Budget .card-one .icon-box .info-2 {
+  justify-content: space-between;
+}
+#dashboard .Budget .card-one .icon-box .info-1 .text-1 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #101828;
+}
+#dashboard .Budget .card-one .icon-box .info-1 .text-2 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #101828;
+}
+#dashboard .Budget .card-one .icon-box .info-1 .text-3 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+#dashboard .Budget .card-one .icon-box .info-2 .text-4 {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  width: fit-content;
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+#dashboard .Budget .card-one .icon-box .info-2 .fill-1 {
+  background-color: #dcfce7;
+  color: #166534;
+}
+#dashboard .Budget .card-one .icon-box .info-2 .fill-2 {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+#dashboard .Budget .card-one .icon-box .info-2 .fill-3 {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+#dashboard .Budget .card-one .icon-box .info-2 .fill-4 {
+  background-color: #dcfce7;
+  color: #166534;
+}
+#dashboard .Budget .card-one .out {
+  width: 100%;
+  height: 8px;
+  border-radius: 20px;
+  background-color: #e5e7eb;
+}
+#dashboard .Budget .card-one .in {
+  height: 100%;
+  border-radius: 20px;
+}
+#dashboard .Budget .card-one .in-1 {
+  width: 50%;
+  background-color: #ff6900;
+}
+#dashboard .Budget .card-one .in-2 {
+  width: 100%;
+  background-color: #fb2c36;
+}
+#dashboard .Budget .card-one .in-3 {
+  width: 80%;
+  background-color: #f6339a;
+}
+#dashboard .Budget .card-one .in-4 {
+  width: 86%;
+  background-color: #00c950;
+}
+
+
+
+#dashboard .payments {
+  grid-area: payments;
+  flex-direction: column;
+  align-items: start;
+  margin-right: 8px;
+  padding: 20px 15px 20px 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  /* perspective: 1000px; */
+  overflow: hidden;
+}
+#dashboard .payments .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .payments .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .payments .title .more:hover {
+  color: #101828;
+}
+#dashboard .payments .title .more i {
+  font-size: 12px;
+}
+#dashboard .payments .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .payments .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .payments .parent{
+    width:100%;
+    height:214px;
+    perspective:1000px;
+    margin-bottom: 10px;
+}
+#dashboard .payments .parent-1{
+    margin-bottom: 0;
+}
+#dashboard .payments .card-inner{
+    width:100%;
+    height:100%;
+    position:relative;
+    transform-style:preserve-3d;
+    transition:transform .6s ease;
+}
+#dashboard .payments .parent:hover .card-inner{
+  transform: rotateY(180deg);
+}
+#dashboard .payments .parent .box{
+    width: 100%;
+    padding: 20px 20px;
+    border-radius: 10px;
+    flex-direction: column;
+    position: absolute;   
+    inset:0; 
+}
+#dashboard .payments .parent .fill-1{
+background-color: #372AAC;
+}
+#dashboard .payments .parent .fill-2{
+background-color: #121313;
+}
+#dashboard .payments .parent .fill-3{
+background-color: #C70036;
+}
+#dashboard .payments .parent .fill-4{
+background-color: #193CB8;
+}
+#dashboard .payments .parent .front-face, 
+#dashboard .payments .parent .back-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility:hidden;
+}
+#dashboard .payments .parent .back-face{
+  background-color: #121313;
+  transform: rotateY(180deg);
+  /* backface-visibility: hidden; */
+}
+#dashboard .payments .parent .back-face .tip{
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(
+    135deg,
+    #181719,
+    #6a6a6c
+    
+  );
+}
+#dashboard .payments .parent .back-face .paragraph{
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 17px;
+  color: #ffffff7a;
+  margin-top: 2px;
+}
+#dashboard .payments .parent .back-face .qr{
+  align-items: center;
+  width: 100%;
+  height: 30px;
+  border-radius: 4px;
+  padding: 0 4px;
+  background-color: #fff;
+  margin-top: 10px;
+}
+#dashboard .payments .parent .back-face .scan{
+  width: 80%;
+  height: 12px;
+  background-color: #D1D3D6;
+  border-radius: 4px;
+}
+#dashboard .payments .parent .back-face .qr span{
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #000000d9;
+}
+#dashboard .payments .parent .back-face .number-10 {
+  flex-direction: column;
+  gap: 5px;
+  align-items: end;
+}
+#dashboard .payments .parent .back-face .number-10 .cvv {
+  width: 25%;
+  flex-direction: column;
+  
+}
+#dashboard .payments .parent .back-face .number-10 .serial{
+font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #fff;
+  align-self: flex-start;
+}
+#dashboard .payments .parent .back-face .number-10 .otp{
+font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #000;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  padding: 6px 2px;
+border-radius: 4px;
+}
+#dashboard .payments .parent .box .item{
+    justify-content: space-between;
+    background-color: transparent;
+    margin-bottom: 30px;
+}
+#dashboard .payments .parent .box .item .empty{
+    width: 50px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: #cbcbce42;
+    align-items: center;
+    justify-content: center;
+}
+#dashboard .payments .parent .box .item .empty-1{
+    width: 25px;
+    height: 15px;
+    border-radius: 4px;
+    background-color: #aeaeb49e;
+}
+#dashboard .payments .parent .box .item i{
+    color: #fff;
+    font-size: 28px;
+    position: relative;
+    z-index: 1;
+}
+#dashboard .payments .parent .box .card-number{
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #fff;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+#dashboard .payments .parent .box .id {
+    justify-content: space-between;
+}
+#dashboard .payments .parent .box .id p{
+font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #ded9d9;
+}
+#dashboard .payments .parent .box .id .word{
+font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #ded9d9;
+}
+#dashboard .payments .parent .box .id .mail{
+font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #ffffff;
+}
+#dashboard .payments .parent .box .ex{
+    flex-direction: column;
+}
+#dashboard .payments .parent .box .ex p{
+    font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #ded9d9;
+}
+
+#dashboard .payments .parent .box .ex span{
+    font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #ffffff;
+}
+#dashboard .payments .parent .box .ex span{
+    font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #fff;
+}
+#dashboard .payments .parent .box .ex .verfiy{
+    font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #00c950;
+}
+#dashboard .payments .parent .front-face .label{
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    color: #fff;
+    background-color: #ffffff47;
+    width: fit-content;
+    border-radius: 20px;
+    padding: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    z-index: 10;
+}
+#dashboard .Income {
+  grid-area: Income;
+  width: 100%;
+  flex-direction: column;
+  align-items: start;
+  margin-right: 8px;
+  padding: 20px 15px 20px 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  height: 100%;
+}
+#dashboard .Income .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .Income .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .Income .title .more:hover {
+  color: #101828;
+}
+#dashboard .Income .title .more i {
+  font-size: 12px;
+}
+#dashboard .Income .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .Income .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .Income .item {
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+#dashboard .Income .item .in {
+  gap: 10px;
+  align-items: center;
+}
+#dashboard .Income .item .in .box {
+  width: 12px;
+  height: 12px;
+  background-color: #00c950;
+}
+#dashboard .Income .item .out {
+  gap: 10px;
+  align-items: center;
+}
+#dashboard .Income .item .out .box-1 {
+  width: 12px;
+  height: 12px;
+  background-color: red;
+}
+#dashboard .Income .item .in .text-1,
+#dashboard .Income .item .out .text-2 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #64748b;
+}
+#dashboard .Income .weeks {
+  width: 100%;
+  align-items: end;
+  justify-content: space-evenly;
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+#dashboard .Income .weeks p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #6a7282;
+}
+#dashboard .Income .weeks .week-1 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+#dashboard .Income .weeks .week-1 .up {
+  gap: 2px;
+  align-items: end;
+}
+#dashboard .Income .weeks .week-1 .up .green {
+  width: 14px;
+  background-color: #10b981;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+#dashboard .Income .weeks .week-1 .up .green:hover {
+  background-color: #40c79a;
+}
+#dashboard .Income .weeks .week-1 .up .green-1 {
+  height: 90px;
+}
+#dashboard .Income .weeks .week-1 .up .green-2 {
+  height: 92px;
+}
+#dashboard .Income .weeks .week-1 .up .green-3 {
+  height: 86px;
+}
+#dashboard .Income .weeks .week-1 .up .green-4 {
+  height: 92px;
+}
+#dashboard .Income .weeks .week-1 .up .red {
+  width: 14px;
+  height: 40px;
+  background-color: #ef4444;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+#dashboard .Income .weeks .week-1 .up .red:hover {
+  background-color: #f26969;
+}
+#dashboard .Income .weeks .week-1 .up .red-1 {
+  height: 40px;
+}
+#dashboard .Income .weeks .week-1 .up .red-2 {
+  height: 43px;
+}
+#dashboard .Income .weeks .week-1 .up .red-3 {
+  height: 37px;
+}
+#dashboard .Income .weeks .week-1 .up .red-4 {
+  height: 46px;
+}
+#dashboard .account-summary {
+  grid-area: account-summary;
+  align-self: start;
+  flex-direction: column;
+  width: 100%;
+  align-items: start;
+  margin-right: 8px;
+  margin-bottom: 10px;
+  padding: 20px 15px 20px 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+#dashboard .account-summary .title {
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+#dashboard .account-summary .title .more {
+  gap: 5px;
+  align-items: center;
+  color: #4a5565;
+  transition: 0.1s ease;
+}
+#dashboard .account-summary .title .more:hover {
+  color: #101828;
+}
+#dashboard .account-summary .title .more i {
+  font-size: 12px;
+}
+#dashboard .account-summary .title .more span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+#dashboard .account-summary .title h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #101828;
+}
+#dashboard .account-summary .card {
+  padding: 20px;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+#dashboard .account-summary .card .icon {
+  width: 50px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+#dashboard .account-summary .card .icon-1 {
+  background-color: #dbeafe;
+  color: #155dfc;
+}
+#dashboard .account-summary .card .icon-2 {
+  background-color: #dbfce7;
+  color: #00a63e;
+}
+#dashboard .account-summary .card .icon-3 {
+  background-color: #f3e8ff;
+  color: #9810fa;
+}
+#dashboard .account-summary .card .bank {
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+#dashboard .account-summary .card .account {
+  flex-direction: column;
+  gap: 2px;
+}
+#dashboard .account-summary .card .account p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #101828;
+}
+#dashboard .account-summary .card .account span {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #6a7282;
+}
+#dashboard .account-summary .card .amount p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #101828;
+}
+#dashboard .account-summary .card .amount-2 p {
+  color: #e7000b;
+}
